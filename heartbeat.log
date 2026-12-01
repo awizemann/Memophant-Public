@@ -178,3 +178,4 @@
 {"ts":"2026-11-11T13:34:39Z","kind":"commit","sha":"1703e4270c5983d41a75afdb0f5b4c9296b5fe17"}
 {"ts":"2026-11-11T17:35:07Z","kind":"commit","sha":"70fdad71540d7a682f47e97e8ff6d45d56c7554a"}
 {"ts":"2026-11-11T17:35:10Z","kind":"release","version":"v4.0.0"}
+{"ts":"2026-12-01T00:06:30Z","kind":"monthly"}
